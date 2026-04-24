@@ -28,14 +28,9 @@ The app will run locally at:    http://localhost:3000
 
 ## Formula Used
 
-`Daily Usage = Total Used / Days Passed`
+Daily Usage = Total Used / Days Passed
 
-`Forecast = Daily Usage x Total Days in Month`
-
-If a user has used `10 GB` in `15 days` and the billing cycle has `30 days`:
-
-- Daily usage = 10 / 15 = 0.67 GB/day
-- Forecast = `0.67 x 30 = 20 GB
+Forecast = Daily Usage x Total Days in Month
 
 ## Features
 
@@ -48,22 +43,5 @@ If a user has used `10 GB` in `15 days` and the billing cycle has `30 days`:
 
 
 
-## Project Structure
-
-src/
-  components/
-    DataForecast.js
-    forecast/
-      AlertToast.js
-      ForecastChartCard.js
-      forecastHelpers.js
-      forecastModel.js
-      InputCard.js
-      InsightCard.js
-      ProgressRow.js
-      ResultCard.js
-      StatusBanner.js
-      UsageProgressCard.js
-```
 
 
